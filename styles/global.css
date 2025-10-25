@@ -28,3 +28,18 @@
     --heading3: 700 1.25rem/1.2 var(--font-family);
     --heading4: 700 1rem/1.2 var(--font-family);
 }
+
+body {
+    font: var(--text);
+    color: var(--text-secondary);
+}
+
+h1,
+h2 {
+    color: var(--text-primary);
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
