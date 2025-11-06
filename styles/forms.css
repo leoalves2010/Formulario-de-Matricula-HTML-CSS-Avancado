@@ -44,7 +44,8 @@ select {
 
 input:focus,
 textarea:focus,
-select:focus {
+select:focus,
+input[type="date"]:focus-within {
     border: 0.0625rem solid var(--stroke-highlight);
     outline: 0.25rem solid var(--surface-secondary);
     outline-offset: 0.1px;
@@ -75,7 +76,8 @@ input[type="date"] {
 
 select {
     content: "";
-    background: url("../assets/icons/arrow-down-01.svg") no-repeat calc(100% - 1rem);
+    background: url("../assets/icons/arrow-down-01.svg") no-repeat
+        calc(100% - 1rem);
 }
 
 .file-area {
@@ -89,13 +91,16 @@ select {
     justify-items: center;
     text-align: center;
     font: var(--text);
-    color: var(--text-tertiary);
+    color: #a8a29e;
     margin-top: 0.5rem;
 
-    & img {
-        width: 3rem;
-        height: auto;
-        color: red;
+    &:hover {
+        background-color: var(--surface-secondary);
+        border-color: var(--stroke-highlight);
+
+        & svg path {
+            stroke: var(--stroke-highlight);
+        }
     }
 }
 
