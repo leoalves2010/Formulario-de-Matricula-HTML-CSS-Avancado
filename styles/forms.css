@@ -1,11 +1,8 @@
-form {
-    margin-top: 3rem;
-}
-
 fieldset {
     border: none;
     display: grid;
     gap: 1.5rem;
+    margin-block: 3rem;
 }
 
 .input-wraper,
@@ -108,4 +105,20 @@ select {
     gap: 0.75rem;
     width: 33rem;
     height: 7.5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.25rem;
+}
+
+.input-wraper:has(input:disabled) {
+    & label {
+        opacity: 0.5;
+    }
+
+    & input {
+        background-color: var(--surface-disabled);
+    }
 }
