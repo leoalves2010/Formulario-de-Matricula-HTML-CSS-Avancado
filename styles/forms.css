@@ -122,3 +122,24 @@ select {
         background-color: var(--surface-disabled);
     }
 }
+
+#responsible + span {
+    font: var(--text-sm);
+    color: #78716c;
+}
+
+input[type="email"]:user-invalid {
+    border: 0.125rem solid var(--semantic-error);
+}
+
+.error-message {
+    display: none;
+}
+
+input[type="email"]:user-invalid + .error-message {
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    font: var(--text-sm);
+    color: var(--semantic-error);
+}
