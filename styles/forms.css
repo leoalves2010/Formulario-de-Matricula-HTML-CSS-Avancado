@@ -197,3 +197,47 @@ label + .radio-wraper {
     grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
     gap: 1rem;
 }
+
+.terms-wrapper {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+
+    & label {
+        font: var(--text);
+
+        & strong {
+            font-weight: 500;
+            color: var(--stroke-highlight);
+        }
+    }
+
+    & input,
+    & input:hover,
+    & input:focus {
+        all: unset;
+        inset: 0;
+        position: absolute;
+    }
+
+    & .checkbox-image {
+        background: url("../assets/icons/checkbox.svg") no-repeat;
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    &:hover,
+    &:focus-within {
+        & .checkbox-image {
+            background: url("../assets/icons/checkbox-hover.svg") no-repeat;
+        }
+    }
+
+    &:has(:checked) {
+        & .checkbox-image {
+            background: url("../assets/icons/checkbox-checked.svg") no-repeat;
+        }
+    }
+}
