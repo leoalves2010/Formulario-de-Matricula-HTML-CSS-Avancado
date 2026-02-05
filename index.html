@@ -157,7 +157,7 @@
 
                             <div class="input-wraper">
                                 <label for="email">E-mail</label>
-                                <input type="email" id="email" />
+                                <input type="email" id="email" required />
                                 <span class="error-message">
                                     <img
                                         src="./assets/icons/alert-circle.svg"
@@ -304,9 +304,7 @@
                             </div>
                         </fieldset>
 
-                        <div
-                            class="terms-wrapper"
-                        >
+                        <div class="terms-wrapper">
                             <div class="checkbox-image"></div>
                             <input type="checkbox" name="terms" id="terms" />
                             <label for="terms">
@@ -315,6 +313,15 @@
                                 <strong>Política de Privacidade</strong> da
                                 escola Estrela do Amanhã.
                             </label>
+                        </div>
+
+                        <div class="actions-wrapper">
+                            <button class="btn-secondary" type="button">
+                                Salvar respostas
+                            </button>
+                            <button class="btn-primary" type="submit">
+                                Fazer matrícula
+                            </button>
                         </div>
                     </form>
                 </div>

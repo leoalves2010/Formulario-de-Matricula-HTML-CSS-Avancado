@@ -90,8 +90,10 @@ select {
     font: var(--text);
     color: #a8a29e;
     margin-top: 0.5rem;
+    cursor: pointer;
 
-    &:hover {
+    &:hover,
+    &:focus {
         background-color: var(--surface-secondary);
         border-color: var(--stroke-highlight);
 
@@ -159,6 +161,7 @@ input[type="email"]:user-invalid + .error-message {
         all: unset;
         position: absolute;
         inset: 0;
+        cursor: pointer;
     }
 
     .radio-image {
@@ -204,6 +207,7 @@ label + .radio-wraper {
     align-items: center;
     gap: 1rem;
     position: relative;
+    margin-bottom: 3rem;
 
     & label {
         font: var(--text);
@@ -220,6 +224,7 @@ label + .radio-wraper {
         all: unset;
         inset: 0;
         position: absolute;
+        cursor: pointer;
     }
 
     & .checkbox-image {
@@ -239,5 +244,47 @@ label + .radio-wraper {
         & .checkbox-image {
             background: url("../assets/icons/checkbox-checked.svg") no-repeat;
         }
+    }
+}
+
+.actions-wrapper {
+    display: flex;
+    gap: 1rem;
+    justify-content: end;
+}
+
+.btn-secondary,
+.btn-primary {
+    border-radius: 0.5rem;
+    min-width: 7.5rem;
+    height: 3rem;
+    font: var(--text);
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    border: 1px solid var(--text-highlight);
+    background-color: var(--surface-primary);
+    color: var(--text-highlight);
+
+    &:hover,
+    &:focus {
+        border: 0.0625rem solid var(--stroke-highlight);
+        outline: 0.25rem solid var(--surface-secondary);
+        outline-offset: 0.1px;
+    }
+}
+
+.btn-primary {
+    border: 1px solid var(--brand-dark);
+    background-color: var(--brand-dark);
+    color: var(--surface-primary);
+
+    &:hover,
+    &:focus {
+        background-color: var(--brand-mid);
+        outline: 0;
     }
 }
